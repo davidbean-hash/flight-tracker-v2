@@ -16,7 +16,7 @@ Build a React + MapLibre web app with a vibrant gradient/glass UI showing all ac
 - **Styling**: TailwindCSS 3, custom glass utilities, Framer Motion for panel/marker animations, Lucide icons, Inter (UI) + JetBrains Mono (flight data) via Fontsource
 - **Map**: MapLibre GL JS with the free CARTO "Dark Matter" raster/vector basemap (no API key)
 - **Data**: OpenSky Network REST API, anonymous (no key)
-- **Project location**: `/Users/davidbean/CascadeProjects/flight-tracker`
+- **Project location**: `/Users/davidbean/CascadeProjects/flight-tracker-v2`
 
 ## Contracts (FROZEN — copy verbatim into every session)
 
@@ -201,7 +201,7 @@ One Zustand store, one poller — everything renders off the store, never off ra
 3. **Devin↔GitHub integration**: ensure the Devin GitHub App is installed on your account (Devin Settings → Integrations → GitHub) so sessions can push branches/PRs to the new repo.
 
 ### Step 1 — Cascade creates repo + Session 0 scaffold locally
-- `gh repo create flight-tracker --public --clone` into `/Users/davidbean/CascadeProjects/flight-tracker`.
+- `gh repo create flight-tracker --public --clone` into `/Users/davidbean/CascadeProjects/flight-tracker-v2`.
 - Scaffold the frozen foundation directly (faster/cheaper than a Devin Session 0): `package.json`, `vite.config.ts` (`/opensky` proxy), `tailwind.config.js` (design tokens), `tsconfig.json` (strict), `index.html`, `src/types.ts` (verbatim contract), `src/styles/index.css` (glass utilities), placeholder `src/App.tsx` + `src/main.tsx`, `PLAN.md` (copy of this plan, so sessions can reference it in-repo).
 - Verify `npm install && npm run build` passes, commit, push to `main`.
 
