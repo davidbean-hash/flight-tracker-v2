@@ -1,9 +1,9 @@
 # Session E — Integration & End-to-End Verification
 
-You are Session E, the integration session. Read `PLAN.md` at the repo root — it is the source of truth. Sessions A–D have opened PRs from branches `session/a-data`, `session/b-map`, `session/c-ui`, `session/d-static`.
+You are Session E, the integration session. Read `PLAN.md` at the repo root — it is the source of truth. Session B (`session/b-map`) is already merged into `main`. Sessions A, C, and D have opened PRs from branches `session/a-data`, `session/c-ui`, `session/d-static`.
 
 ## Steps
-1. Merge into an integration branch `session/e-integration` in order: D → A → B → C. Frozen-file drift between branches is resolved in favor of PLAN.md.
+1. Merge into an integration branch `session/e-integration` in order: D → A → C (`main` already contains B). Frozen-file drift between branches is resolved in favor of PLAN.md.
 2. Delete all `__mocks__` stubs and placeholder swap points; wire the real `flightStore`, `format.ts`, and components together in `src/App.tsx` (full layout per PLAN.md UI Spec) and start the poller on mount.
 3. Replace the placeholder `App.tsx` content entirely; keep `src/main.tsx` as-is unless wiring requires changes.
 4. Add Playwright and write e2e tests covering the full flow:
